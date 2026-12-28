@@ -12,7 +12,7 @@ app.use(cors());
 const upload = multer({ dest: 'uploads/' });
 
 // 1. MONGODB ATLAS CONNECTION
-const MONGO_URI = 'mongodb+srv://admin:admin12345@cluster0.ohnfrd3.mongodb.net/school_erp?retryWrites=true&w=majority&appName=Cluster0';
+const MONGO_URI = 'mongodb+srv://admin:Avr360@cluster0.ohnfrd3.mongodb.net/school_erp?retryWrites=true&w=majority&appName=Cluster0';
 
 mongoose.connect(MONGO_URI)
   .then(() => console.log('MongoDB Atlas Connected Successfully! 🚀'))
